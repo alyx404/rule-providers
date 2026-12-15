@@ -1,5 +1,4 @@
 payload:
- - PROCESS-NAME,lucky.exe
  - PROCESS-NAME,hysteria
  - PROCESS-NAME,hysteria.exe
  - PROCESS-NAME,leaf
