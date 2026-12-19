@@ -1,4 +1,7 @@
 payload:
+  - +.apps.apple.com
+  - +.appstore.com
+  - +.appsto.re
   - +.xp.apple.com
   - +.cds.apple.com
   - +.cl1.apple.com
@@ -11,12 +14,7 @@ payload:
   - +.mesu.apple.com
   - +.ocsp.apple.com
   - +.pba0.apple.com
-  - +.s.mzstatic.com
-  - +.a1.mzstatic.com
-  - +.a2.mzstatic.com
-  - +.a3.mzstatic.com
-  - +.a4.mzstatic.com
-  - +.a5.mzstatic.com
+  - +.mzstatic.com
   - +.certs.apple.com
   - +.cstat.apple.com
   - +.ipcdn.apple.com
@@ -31,17 +29,10 @@ payload:
   - +.dejavu.apple.com
   - +.gs-loc.apple.com
   - +.iadsdk.apple.com
-  - +.is1.mzstatic.com
-  - +.is2.mzstatic.com
-  - +.is3.mzstatic.com
-  - +.is4.mzstatic.com
-  - +.is5.mzstatic.com
   - +.itunes.apple.com
-  - +.ml.cdn-apple.com
   - +.swdist.apple.com
   - +.swscan.apple.com
   - +.sylvan.apple.com
-  - +.apps.mzstatic.com
   - +.guzzoni.apple.com
   - +.init-kt.apple.com
   - +.pancake.apple.com
@@ -51,7 +42,7 @@ payload:
   - +.appldnld.apple.com
   - +.init.ess.apple.com
   - +.cdsassets.apple.com
-  - +.cstat.cdn-apple.com
+  - +.cdn-apple.com
   - +.gs-loc-cn.apple.com
   - +.iphone-ld.apple.com
   - +.seed.siri.apple.com
@@ -71,7 +62,6 @@ payload:
   - +.probe.siri.apple.com
   - +.weatherkit.apple.com
   - +.adcdownload.apple.com
-  - +.appleid.cdn-apple.com
   - +.cdn1.apple-mapkit.com
   - +.cdn2.apple-mapkit.com
   - +.cdn3.apple-mapkit.com
@@ -81,8 +71,6 @@ payload:
   - +.gsp11-cn.ls.apple.com
   - +.gsp12-cn.ls.apple.com
   - +.gsp13-cn.ls.apple.com
-  - +.mensura.cdn-apple.com
-  - +.updates.cdn-apple.com
   - +.weather-map.apple.com
   - +.appldnld.g.aaplimg.com
   - +.gspe19-cn.ls.apple.com
@@ -105,9 +93,7 @@ payload:
   - +.devstreaming-cdn.apple.com
   - +.gspe19-cn-ssl.ls.apple.com
   - +.gspe79-cn-ssl.ls.apple.com
-  - +.publicassets.cdn-apple.com
   - +.stocks-sparkline.apple.com
-  - +.updates-http.cdn-apple.com
   - +.itunes-apple.com.akadns.net
   - +.seed-sequoia.siri.apple.com
   - +.seed-swallow.siri.apple.com
@@ -122,11 +108,9 @@ payload:
   - +.smp-device-content.apple.com
   - +.tj-pod1-smp-device.apple.com
   - +.mesu-cdn.apple.com.akadns.net
-  - +.shazam-insights.cdn-apple.com
   - +.clientflow.apple.com.akadns.net
   - +.guzzoni-apple-com.v.aaplimg.com
   - +.mesu-china.apple.com.akadns.net
-  - +.store.storeimages.cdn-apple.com
   - +.swallow-apple-com.v.aaplimg.com
   - +.swscan-cdn.apple.com.akadns.net
   - +.adcdownload.apple.com.akadns.net
@@ -135,7 +119,6 @@ payload:
   - +.oscdn.origin-apple.com.akadns.net
   - +.valid.origin-apple.com.akadns.net
   - +.weather-data.apple.com.akadns.net
-  - +.app-site-association.cdn-apple.com
   - +.configuration.apple.com.akadns.net
   - +.dd-cdn.origin-apple.com.akadns.net
   - +.swcatalog-cdn.apple.com.akadns.net
