@@ -48,7 +48,7 @@ payload:
   - +.seed.siri.apple.com
   - +.static.gc.apple.com
   - +.swcatalog.apple.com
-  - +.swcdn.g.aaplimg.com
+  - +.aaplimg.com
   - +.cdn.apple-mapkit.com
   - +.clientflow.apple.com
   - +.gsp4-cn.ls.apple.com
@@ -66,13 +66,11 @@ payload:
   - +.cdn2.apple-mapkit.com
   - +.cdn3.apple-mapkit.com
   - +.cdn4.apple-mapkit.com
-  - +.cds-cdn.v.aaplimg.com
   - +.experiments.apple.com
   - +.gsp11-cn.ls.apple.com
   - +.gsp12-cn.ls.apple.com
   - +.gsp13-cn.ls.apple.com
   - +.weather-map.apple.com
-  - +.appldnld.g.aaplimg.com
   - +.gspe19-cn.ls.apple.com
   - +.weather-data.apple.com
   - +.weather-map2.apple.com
@@ -102,16 +100,12 @@ payload:
   - +.download.developer.apple.com
   - +.gspe11-2-cn-ssl.ls.apple.com
   - +.gspe19-2-cn-ssl.ls.apple.com
-  - +.iosapps.itunes.g.aaplimg.com
-  - +.osxapps.itunes.g.aaplimg.com
   - +.sh-pod2-smp-device.apple.com
   - +.smp-device-content.apple.com
   - +.tj-pod1-smp-device.apple.com
   - +.mesu-cdn.apple.com.akadns.net
   - +.clientflow.apple.com.akadns.net
-  - +.guzzoni-apple-com.v.aaplimg.com
   - +.mesu-china.apple.com.akadns.net
-  - +.swallow-apple-com.v.aaplimg.com
   - +.swscan-cdn.apple.com.akadns.net
   - +.adcdownload.apple.com.akadns.net
   - +.cn-smp-paymentservices.apple.com
